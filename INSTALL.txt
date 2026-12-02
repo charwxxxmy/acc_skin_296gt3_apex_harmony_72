@@ -1,0 +1,7 @@
+﻿Apex Predator Harmony Racing · 72   |   v1.0
+2026 GT World Challenge Asia · 幻彩外观 · Ferrari 296 GT3
+
+将本包的 Customs 合并到“文档/Assetto Corsa Competizione”下。进入单人模式、赛车选择，选 Ferrari 296 GT3 (2023)，在车队列表选 Apex Predator Harmony Racing，选择 72 号 Pro-Am。
+移除本涂装时，只需移除 Customs/Cars/apex_harmony_72_gtwca_2026_v10.json 和 Customs/Liveries/apex_harmony_72_gtwca_2026_v10。
+
+实车为 296 GT3 Evo，本作适配 ACC 中的 2023 款 296 GT3。4096×4096 车身与图案贴图单独设置反射。金属近似版预置青蓝和紫色的分布，由游戏实时渲染清漆与环境反光。原车同一面板随角度切换色相的效果另附离线对照页。ACC 自带比赛号码牌、风挡与部分车身套件会随赛事呈现。
